@@ -8,6 +8,7 @@ import {msg} from '@lingui/macro'
 import {useLingui} from '@lingui/react'
 import * as Sentry from '@sentry/react-native'
 
+import {CustomPrivyProvider} from '#/lib/privy/custom-privy-provider'
 import {QueryProvider} from '#/lib/react-query'
 import {Provider as StatsigProvider} from '#/lib/statsig/statsig'
 import {ThemeProvider} from '#/lib/ThemeContext'
@@ -200,7 +201,9 @@ function App() {
                     <LightboxStateProvider>
                       <PortalProvider>
                         <StarterPackProvider>
-                          <InnerApp />
+                          <CustomPrivyProvider>
+                            <InnerApp />
+                          </CustomPrivyProvider>
                         </StarterPackProvider>
                       </PortalProvider>
                     </LightboxStateProvider>

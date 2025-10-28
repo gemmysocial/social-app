@@ -24,6 +24,12 @@ module.exports = async function (env, argv) {
     'react-native$': 'react-native-web',
     'react-native-webview': 'react-native-web-webview',
   })
+  config.externals = {
+    ['@solana/kit']: 'commonjs @solana/kit',
+    ['@solana-program/memo']: 'commonjs @solana-program/memo',
+    ['@solana-program/system']: 'commonjs @solana-program/system',
+    ['@solana-program/token']: 'commonjs @solana-program/token',
+  }
   config.module.rules = [
     ...(config.module.rules || []),
     reactNativeWebWebviewConfiguration,

@@ -72,6 +72,15 @@
     "icons:optimize": "svgo -f ./assets/icons"
   },
   "dependencies": {
+    "@privy-io/react-auth": "^3.4.1",
+    "@solana-mobile/mobile-wallet-adapter-protocol": "^2.2.0-new-arch-beta",
+    "@solana-mobile/mobile-wallet-adapter-protocol-web3js": "^2.1.4",
+    "@solana-program/memo": "^0.9.0",
+    "@solana-program/system": "^0.9.0",
+    "@solana-program/token": "^0.7.0",
+    "@solana/kit": "^5.0.0",
+    "@solana/wallet-adapter-react-ui": "^0.9.35",
+    "@solana/web3.js": "1",
     "@atproto/api": "^0.17.1",
     "@bitdrift/react-native": "^0.6.8",
     "@braintree/sanitize-url": "^6.0.2",
